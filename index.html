@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guía de Listas, Tuplas y Diccionarios</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>📘 Guía de Listas, Tuplas y Diccionarios en Python</h1>
+      <p>Estructuras de datos básicas para principiantes</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>📋 Listas</h2>
+
+        <p>
+          Una lista es una colección de elementos almacenados en una sola
+          variable. Las listas pueden modificarse, agregar elementos y eliminar
+          elementos.
+        </p>
+
+        <h3>Ejemplo</h3>
+
+        <pre>
+frutas = ["Manzana", "Pera", "Uva"]
+        </pre>
+
+        <h3>¿Dónde se utilizan?</h3>
+
+        <ul>
+          <li>Lista de alumnos.</li>
+          <li>Lista de productos.</li>
+          <li>Lista de calificaciones.</li>
+          <li>Lista de tareas.</li>
+        </ul>
+
+        <h3>Métodos más comunes</h3>
+
+        <table>
+          <tr>
+            <th>Método</th>
+            <th>Función</th>
+          </tr>
+
+          <tr>
+            <td>append()</td>
+            <td>Agregar elemento</td>
+          </tr>
+
+          <tr>
+            <td>remove()</td>
+            <td>Eliminar elemento</td>
+          </tr>
+
+          <tr>
+            <td>pop()</td>
+            <td>Eliminar por posición</td>
+          </tr>
+
+          <tr>
+            <td>sort()</td>
+            <td>Ordenar lista</td>
+          </tr>
+
+          <tr>
+            <td>len()</td>
+            <td>Contar elementos</td>
+          </tr>
+        </table>
+
+        <h3>Ejemplos</h3>
+
+        <pre>
+frutas.append("Sandía")
+frutas.remove("Pera")
+frutas.sort()
+
+print(len(frutas))
+        </pre>
+
+        <h3>Ejercicios</h3>
+
+        <ol>
+          <li>Crear una lista con 5 nombres.</li>
+          <li>Agregar un nombre nuevo.</li>
+          <li>Eliminar un nombre.</li>
+          <li>Mostrar la cantidad de elementos.</li>
+          <li>Mostrar todos los nombres utilizando un ciclo.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>🔒 Tuplas</h2>
+
+        <p>
+          Una tupla es similar a una lista, pero sus elementos no pueden
+          modificarse después de ser creados.
+        </p>
+
+        <h3>Ejemplo</h3>
+
+        <pre>
+dias = (
+    "Lunes",
+    "Martes",
+    "Miércoles"
+)
+        </pre>
+
+        <h3>¿Dónde se utilizan?</h3>
+
+        <ul>
+          <li>Días de la semana.</li>
+          <li>Meses del año.</li>
+          <li>Coordenadas.</li>
+          <li>Información fija.</li>
+        </ul>
+
+        <h3>Operaciones comunes</h3>
+
+        <table>
+          <tr>
+            <th>Operación</th>
+            <th>Descripción</th>
+          </tr>
+
+          <tr>
+            <td>len()</td>
+            <td>Cantidad de elementos</td>
+          </tr>
+
+          <tr>
+            <td>index()</td>
+            <td>Buscar posición</td>
+          </tr>
+
+          <tr>
+            <td>count()</td>
+            <td>Contar repeticiones</td>
+          </tr>
+        </table>
+
+        <h3>Ejemplos</h3>
+
+        <pre>
+dias.index("Martes")
+
+dias.count("Lunes")
+        </pre>
+
+        <h3>Ejercicios</h3>
+
+        <ol>
+          <li>Crear una tupla con los días de la semana.</li>
+          <li>Mostrar el primer día.</li>
+          <li>Mostrar el último día.</li>
+          <li>Contar cuántas veces aparece un valor.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>🪪 Diccionarios</h2>
+
+        <p>Un diccionario almacena información mediante pares clave-valor.</p>
+
+        <h3>Ejemplo</h3>
+
+        <pre>
+alumno = {
+    "nombre":"Roberto",
+    "edad":24,
+    "carrera":"LTI"
+}
+        </pre>
+
+        <h3>¿Dónde se utilizan?</h3>
+
+        <ul>
+          <li>Datos de usuarios.</li>
+          <li>Productos.</li>
+          <li>Empleados.</li>
+          <li>Configuraciones.</li>
+        </ul>
+
+        <h3>Métodos más comunes</h3>
+
+        <table>
+          <tr>
+            <th>Método</th>
+            <th>Función</th>
+          </tr>
+
+          <tr>
+            <td>keys()</td>
+            <td>Mostrar claves</td>
+          </tr>
+
+          <tr>
+            <td>values()</td>
+            <td>Mostrar valores</td>
+          </tr>
+
+          <tr>
+            <td>items()</td>
+            <td>Mostrar clave y valor</td>
+          </tr>
+
+          <tr>
+            <td>get()</td>
+            <td>Obtener valor</td>
+          </tr>
+
+          <tr>
+            <td>pop()</td>
+            <td>Eliminar elemento</td>
+          </tr>
+        </table>
+
+        <h3>Ejemplos</h3>
+
+        <pre>
+print(alumno["nombre"])
+
+print(alumno.keys())
+
+print(alumno.values())
+
+alumno.pop("edad")
+        </pre>
+
+        <h3>Ejercicios</h3>
+
+        <ol>
+          <li>Crear un diccionario con tus datos.</li>
+          <li>Mostrar únicamente tu nombre.</li>
+          <li>Agregar una ciudad.</li>
+          <li>Eliminar un dato.</li>
+          <li>Recorrer todo el diccionario.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>📊 Resumen Rápido</h2>
+
+        <table>
+          <tr>
+            <th>Estructura</th>
+            <th>Sintaxis</th>
+            <th>¿Se puede modificar?</th>
+          </tr>
+
+          <tr>
+            <td>Lista</td>
+            <td>[]</td>
+            <td>✅ Sí</td>
+          </tr>
+
+          <tr>
+            <td>Tupla</td>
+            <td>()</td>
+            <td>❌ No</td>
+          </tr>
+
+          <tr>
+            <td>Diccionario</td>
+            <td>{}</td>
+            <td>✅ Sí</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+  </body>
+</html>
